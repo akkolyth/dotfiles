@@ -1,5 +1,6 @@
 typeset -U path PATH
 path=("$HOME/.local/bin" "${path[@]}")
+export KUBECONFIG="$HOME/.kube/config"
 
 export ZSH="${ZSH:-$HOME/.oh-my-zsh}"
 ZSH_THEME=""
